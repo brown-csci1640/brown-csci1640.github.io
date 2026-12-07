@@ -87,6 +87,25 @@
     ]
   },
   {
+    "title": "General Readings 9-11",
+    "released": true,
+    "linksActive": true,
+    "readings": [
+      {
+        "title": "Honeywords: Making Password-Cracking Detectable",
+        "link": "https://drive.google.com/file/d/15x3fEiXidFA2rxLc29oo91YVUs4kluyk/view?usp=sharing"
+      },
+      {
+        "title": "Honeywords in Practice",
+        "link": "https://drive.google.com/file/d/185GF0KlkC-d-NS_FcDQfGO-fGxjmBz9h/view?usp=sharing"
+      },
+      {
+        "title": "PillarBox: Combating Next-Generation Malware with Fast Forward-Secure Logging",
+        "link": "https://drive.google.com/file/d/1qaPu7a-KomSMbRiIclfLOPMzKSJ1F_8Z/view?usp=sharing"
+      }
+    ]
+  },
+  {
     "title": "Class Readings 6-9",
     "released": true,
     "linksActive": true,
