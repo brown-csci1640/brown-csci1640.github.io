@@ -121,6 +121,25 @@
     ]
   },
   {
+    "title": "Class Reading 11",
+    "released": true,
+    "linksActive": true,
+    "readings": [
+      {
+        "title": "Ganguli et al., Red Teaming Language Models to Reduce Harms",
+        "link": "https://drive.google.com/file/d/1H5jWfvYubWVflcYMnQ8Cin9B1PDMSDnh/view?usp=drive_link"
+      },
+      {
+        "title": "Kirchenbauer et al., A Watermark for Large Language Models",
+        "link": "https://drive.google.com/file/d/1Or6G0Y0EMNV1_TCgSAtZ8oLaJw_KOaff/view?usp=drive_link"
+      },
+      {
+        "title": "Fang et al., LLM Agents can Autonomously Hack Websites",
+        "link": "https://drive.google.com/file/d/1aWytZzbibM1AZFefwVS5mM1bNvxBGzqd/view?usp=drive_link"
+      }
+    ]
+  },
+  {
     "title": "Reading Set 2",
     "released": false,
     "linksActive": false,

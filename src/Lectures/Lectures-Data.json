@@ -122,7 +122,8 @@
   {
     "Date": "Dec 7",
     "Topic": "Special Topic & Buffer (Reading period)",
-    "Reading": "-",
+    "Reading": "https://brown-csci1640.github.io/#/resources",
+    "ReadingLabel": "Class 12",
     "Slides": "",
     "Quiz": "",
     "Recording": "",
