@@ -81,17 +81,22 @@ export default function Lectures() {
             </div>
           ));
 
-    const homework =
-      lecture.Homework && lecture.Homework.trim() !== "" ? (
-        <a
-          href={lecture.Homework}
-        >
-          {lecture.HomeworkLabel || "HW"}
-        </a>
-      ) : null;
+    // Multiple assignments: comma-separate Homework and HomeworkLabel, in the same order
+    const homeworkLabels = lecture.HomeworkLabel
+      ? lecture.HomeworkLabel.split(",").map((label) => label.trim())
+      : [];
+
+    const homeworks =
+      lecture.Homework && lecture.Homework.trim() !== ""
+        ? lecture.Homework.split(",").map((url, idx) => (
+            <a key={idx} href={url.trim()}>
+              {homeworkLabels[idx] || "HW"}
+            </a>
+          ))
+        : [];
 
     const links = [slidesLink, recordingLink];
-    const assignments = [homework, quizLink].filter(Boolean);
+    const assignments = [...homeworks, quizLink].filter(Boolean);
 
     return (
       <tr key={index}>

@@ -72,7 +72,7 @@
     ]
   },
   {
-    "title": "General Readings 7, 8",
+    "title": "General Readings 7-8",
     "released": true,
     "linksActive": true,
     "readings": [
@@ -83,6 +83,25 @@
       {
         "title": "Darktrace's Cyber AI Analyst in Action: 4 Real-World Investigations into Advanced Threat Actors",
         "link": "https://www.darktrace.com/blog/darktraces-cyber-ai-analyst-in-action-4-real-world-investigations-into-advanced-threat-actors"
+      }
+    ]
+  },
+  {
+    "title": "General Readings 9-11",
+    "released": true,
+    "linksActive": true,
+    "readings": [
+      {
+        "title": "Honeywords: Making Password-Cracking Detectable",
+        "link": "https://drive.google.com/file/d/15x3fEiXidFA2rxLc29oo91YVUs4kluyk/view?usp=sharing"
+      },
+      {
+        "title": "Honeywords in Practice",
+        "link": "https://drive.google.com/file/d/185GF0KlkC-d-NS_FcDQfGO-fGxjmBz9h/view?usp=sharing"
+      },
+      {
+        "title": "PillarBox: Combating Next-Generation Malware with Fast Forward-Secure Logging",
+        "link": "https://drive.google.com/file/d/1qaPu7a-KomSMbRiIclfLOPMzKSJ1F_8Z/view?usp=sharing"
       }
     ]
   },
@@ -117,25 +136,6 @@
       {
         "title": "Class Reading 10 - PassGAN",
         "link": "https://drive.google.com/file/d/1usWPPGtEia6ywP4B3ekqAtR9j8AMJU8i/view?usp=sharing"
-      }
-    ]
-  },
-  {
-    "title": "Class Reading 11",
-    "released": true,
-    "linksActive": true,
-    "readings": [
-      {
-        "title": "Ganguli et al., Red Teaming Language Models to Reduce Harms",
-        "link": "https://drive.google.com/file/d/1H5jWfvYubWVflcYMnQ8Cin9B1PDMSDnh/view?usp=drive_link"
-      },
-      {
-        "title": "Kirchenbauer et al., A Watermark for Large Language Models",
-        "link": "https://drive.google.com/file/d/1Or6G0Y0EMNV1_TCgSAtZ8oLaJw_KOaff/view?usp=drive_link"
-      },
-      {
-        "title": "Fang et al., LLM Agents can Autonomously Hack Websites",
-        "link": "https://drive.google.com/file/d/1aWytZzbibM1AZFefwVS5mM1bNvxBGzqd/view?usp=drive_link"
       }
     ]
   },

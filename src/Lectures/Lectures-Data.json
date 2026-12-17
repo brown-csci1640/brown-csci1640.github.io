@@ -32,7 +32,7 @@
   },
   {
     "Date": "Oct 5",
-    "Topic": "AI/ML: Terms, Principles, Tools, Security in ML I: Outsourced ML, Homomorphic Encryption",
+    "Topic": "AI/ML: Terms, Principles, Tools, \nSecurity in ML I: Outsourced ML, Homomorphic Encryption",
     "Reading": "https://drive.google.com/drive/folders/1Q4cYrbhirpVTqGy0OVfAjcXrG1He9ccg?usp=sharing",
     "ReadingLabel": "Class 2-3",
     "Slides": "https://drive.google.com/file/d/1R3UD-UoR35Q1f961soSEdpotQjiWWzpe/view?usp=sharing",
@@ -69,82 +69,87 @@
     "Quiz": "",
     "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=eca9d45b-1f36-44cf-8a27-b4d4001f26ec",
     "Homework": "https://docs.google.com/forms/d/e/1FAIpQLSeYVehGBB6fLxg4oblWEa6frSMC3DfbWVJSLWFp3DZSj_M6Wg/viewform",
-    "HomeworkLabel": "Final Project Proposal Form"
+    "HomeworkLabel": "Final Project Proposal"
   },
   {
     "Date": "Nov 2",
-    "Topic": "Adversarial ML II",
+    "Topic": "Adversarial ML II: Adversarial Examples, Evasion, Availability, \nPrivacy, Physical and Energy Attacks",
     "Reading": "https://drive.google.com/drive/folders/17pyxEloSU_yKJQ-KOx6vSDTRPrZuT5fO?usp=sharing",
-    "ReadingLabel": "Class 7-8",
+    "ReadingLabel": "Class 8-9",
     "Slides": "https://drive.google.com/file/d/1GO5bwmchX3vQux4lDyYSOZK_ucKO2qs3/view?usp=sharing",
     "Quiz": "",
     "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b5108501-6848-4808-9375-b4d4001f2723",
-    "Homework": ""
+    "Homework": "https://www.gradescope.com/courses/1399303",
+    "HomeworkLabel": "HW 1-2 (due Nov 10)"
   },
   {
     "Date": "Nov 9",
-    "Topic": "AI for Cyber Defense",
+    "Topic": "More on Poisoning and Evasion Attacks",
     "Reading": "https://drive.google.com/drive/folders/17pyxEloSU_yKJQ-KOx6vSDTRPrZuT5fO?usp=sharing",
-    "ReadingLabel": "Class 9",
-    "Slides": "",
+    "ReadingLabel": "Class 10",
+    "Slides": "https://drive.google.com/file/d/1FpkCfdXsdOdoBpbWBBhaBBM8N35wlPdV/view?usp=sharing",
     "Quiz": "",
     "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=917eff1d-bad9-418a-89d3-b50b01630731",
-    "Homework": ""
+    "Homework": "https://www.gradescope.com/courses/1399303",
+    "HomeworkLabel": "HW 1-2 zip submission (due Nov 10)"
   },
   {
     "Date": "Nov 16",
-    "Topic": "AI for Cyber Attacks [CANCELLED]",
-    "Reading": "https://drive.google.com/file/d/1usWPPGtEia6ywP4B3ekqAtR9j8AMJU8i/view?usp=sharing, https://brown-csci1640.github.io/#/resources",
-    "ReadingLabel": "Class 10, General 7 & 8",
+    "Topic": "AI for Cyber Defense and AI for Cyber Attacks (CANCELLED)",
+    "Reading": "https://brown-csci1640.github.io/#/resources",
+    "ReadingLabel": "General 7-8",
     "Slides": "",
     "Quiz": "",
     "Recording": "",
-    "Homework": ""
+    "Homework": "https://www.gradescope.com/courses/1399303,https://www.gradescope.com/courses/1399303",
+    "HomeworkLabel": "HW 3 (due Dec 1), HW 3 zip (due Dec 1)"
   },
   {
     "Date": "Nov 23",
-    "Topic": "Security Issues in AI Technologies I",
+    "Topic": "More Security Issues in AI Technologies: LLMs, LLM Refinement, AI Agents, \nSmart Speakers, Autonomous Cars, Law and Ethics, The Perils of AI (CANCELLED)",
     "Reading": "-",
-    "Slides": "",
+    "Slides": "https://drive.google.com/file/d/1lghufwvyhmL_YfVZinYDz1NkYce0VfQk/view?usp=sharing",
     "Quiz": "",
     "Recording": "",
-    "Homework": ""
+    "Homework": "https://www.gradescope.com/courses/1399303",
+    "HomeworkLabel": "Final Project Milestone (due Nov 23)"
   },
   {
     "Date": "Nov 30",
-    "Topic": "Security Issues in AI Technologies II",
-    "Reading": "-",
-    "Slides": "",
+    "Topic": "Special Topics I (AI for Cyber Defense): Information-Based Security, \nML-Based Threat Detection, AI-Based Access Control, Honeywords, PassGAN",
+    "Reading": "https://drive.google.com/drive/folders/1Po3puklCvN-IIBAhxShJvtHjmmoEy9wr?usp=sharing",
+    "ReadingLabel": "General 9-11",
+    "Slides": "https://drive.google.com/file/d/13LnkY6k7K-7z_-qvqWEi3hGVadBFu1xS/view?usp=sharing",
     "Quiz": "",
-    "Recording": "",
+    "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0f801f0b-69eb-4256-a13e-b4d4001f2a5b",
     "Homework": ""
   },
   {
     "Date": "Dec 7",
-    "Topic": "Special Topic & Buffer (Reading period)",
-    "Reading": "https://brown-csci1640.github.io/#/resources",
-    "ReadingLabel": "Class 12",
-    "Slides": "",
+    "Topic": "Special Topics II (AI for Cyber Attacks): Adversial ML as Attack Tool, \nAI Phishing, GANs, Deepfakes, Attacks with/on LLMs (Reading period)",
+    "Reading": "-",
+    "Slides": "https://drive.google.com/file/d/1KPPqLLvqGvkFSMC4dDHlFq5oNMY1bnVW/view?usp=sharing",
     "Quiz": "",
-    "Recording": "",
+    "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b18e332d-52a4-4267-902f-b4d4001f2a9d",
     "Homework": ""
   },
   {
     "Date": "Dec 12",
-    "Topic": "Final Project Presentations (Exam period, assigned exam slot)",
+    "Topic": "Final Project Presentations I (Exam period)",
     "Reading": "-",
     "Slides": "",
     "Quiz": "",
-    "Recording": "",
+    "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5079296e-745b-4150-8adb-b51f0007e939",
     "Homework": ""
   },
   {
     "Date": "Dec 14",
-    "Topic": "Final Project Presentations (Exam period, class slot)",
+    "Topic": "Final Project Presentations II (Exam period)",
     "Reading": "-",
     "Slides": "",
     "Quiz": "",
-    "Recording": "",
-    "Homework": ""
+    "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8008fa67-3c12-4bcb-bd6d-b521000bb23d",
+    "Homework": "https://www.gradescope.com/courses/1399303",
+    "HomeworkLabel": "Final Project Submission (due Dec 15)"
   }
 ]
