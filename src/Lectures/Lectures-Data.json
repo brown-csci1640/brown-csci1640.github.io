@@ -66,7 +66,8 @@
     "Reading": "https://drive.google.com/drive/folders/17pyxEloSU_yKJQ-KOx6vSDTRPrZuT5fO?usp=sharing, https://brown-csci1640.github.io/#/resources",
     "ReadingLabel": "Class 6-7, General 4-6",
     "Slides": "https://drive.google.com/file/d/1oBaRYwNfiIFuvFqCW8q3eLBbCrN_vUCV/view?usp=sharing",
-    "Quiz": "",
+    "Quiz": "https://www.gradescope.com/courses/1399303",
+    "QuizLabel": "Lectures 6 & 7 (Cancelled)",
     "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=eca9d45b-1f36-44cf-8a27-b4d4001f26ec",
     "Homework": "https://drive.google.com/file/d/16Y88GoZQeaIqeLAWC5seCCJoVHtGvZVH/view?usp=drive_link, https://docs.google.com/forms/d/e/1FAIpQLSeYVehGBB6fLxg4oblWEa6frSMC3DfbWVJSLWFp3DZSj_M6Wg/viewform",
     "HomeworkLabel": "HW 1-2, Final Project Proposal"
@@ -94,7 +95,7 @@
   },
   {
     "Date": "Nov 16",
-    "Topic": "AI for Cyber Defense and AI for Cyber Attacks (CANCELLED)",
+    "Topic": "AI for Cyber Defense and AI for Cyber Attacks (Covered in Lectures 11 & 12)",
     "Reading": "https://brown-csci1640.github.io/#/resources",
     "ReadingLabel": "General 7-8",
     "Slides": "",
@@ -105,7 +106,7 @@
   },
   {
     "Date": "Nov 23",
-    "Topic": "More Security Issues in AI Technologies: LLMs, LLM Refinement, AI Agents, \nSmart Speakers, Autonomous Cars, Law and Ethics, The Perils of AI (CANCELLED)",
+    "Topic": "More Security Issues in AI Technologies: LLMs, LLM Refinement, AI Agents, \nSmart Speakers, Autonomous Cars, Law and Ethics, The Perils of AI (Cancelled)",
     "Reading": "-",
     "Slides": "https://drive.google.com/file/d/1lghufwvyhmL_YfVZinYDz1NkYce0VfQk/view?usp=sharing",
     "Quiz": "",
@@ -114,7 +115,7 @@
   },
   {
     "Date": "Nov 30",
-    "Topic": "Special Topics I (AI for Cyber Defense): Information-Based Security, \nML-Based Threat Detection, AI-Based Access Control, Honeywords, PassGAN",
+    "Topic": "Special Topics I (+ AI for Cyber Defense): Information-Based Security, \nML-Based Threat Detection, AI-Based Access Control, Honeywords, PassGAN",
     "Reading": "https://drive.google.com/drive/folders/1Po3puklCvN-IIBAhxShJvtHjmmoEy9wr?usp=sharing",
     "ReadingLabel": "General 9-11",
     "Slides": "https://drive.google.com/file/d/13LnkY6k7K-7z_-qvqWEi3hGVadBFu1xS/view?usp=sharing",
@@ -124,7 +125,7 @@
   },
   {
     "Date": "Dec 7",
-    "Topic": "Special Topics II (AI for Cyber Attacks): Adversial ML as Attack Tool, \nAI Phishing, GANs, Deepfakes, Attacks with/on LLMs (Reading period)",
+    "Topic": "Special Topics II (+ AI for Cyber Attacks): Adversial ML as Attack Tool, \nAI Phishing, GANs, Deepfakes, Attacks with/on LLMs (Reading period)",
     "Reading": "https://brown-csci1640.github.io/#/resources",
     "ReadingLabel": "Class 11",
     "Slides": "https://drive.google.com/file/d/1KPPqLLvqGvkFSMC4dDHlFq5oNMY1bnVW/view?usp=sharing",
