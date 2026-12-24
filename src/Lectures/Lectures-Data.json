@@ -105,7 +105,7 @@
   },
   {
     "Date": "Nov 23",
-    "Topic": "More Security Issues in AI Technologies: LLMs, LLM Refinement, AI Agents, \nSmart Speakers, Autonomous Cars, Law and Ethics, The Perils of AI (Cancelled)",
+    "Topic": "More Security Issues in AI Technologies: LLMs, LLM Refinement, AI Agents, \nSmart Speakers, Autonomous Cars, Law and Ethics, The Perils of AI \n(Cancelled)",
     "Reading": "-",
     "Slides": "https://drive.google.com/file/d/1lghufwvyhmL_YfVZinYDz1NkYce0VfQk/view?usp=sharing",
     "Quiz": "",
@@ -124,7 +124,7 @@
   },
   {
     "Date": "Dec 7",
-    "Topic": "Special Topics II (+ AI for Cyber Attacks): Adversial ML as Attack Tool, \nAI Phishing, GANs, Deepfakes, Attacks with/on LLMs (Reading period)",
+    "Topic": "Special Topics II (+ AI for Cyber Attacks): Adversial ML as Attack Tool, \nAI Phishing, GANs, Deepfakes, Attacks with/on LLMs /n(Reading period)",
     "Reading": "https://brown-csci1640.github.io/#/resources",
     "ReadingLabel": "Class 11",
     "Slides": "https://drive.google.com/file/d/1KPPqLLvqGvkFSMC4dDHlFq5oNMY1bnVW/view?usp=sharing",
@@ -135,7 +135,7 @@
   },
   {
     "Date": "Dec 12",
-    "Topic": "Final Project Presentations I (Exam period)",
+    "Topic": "Final Project Presentations I /n(Exam period)",
     "Reading": "-",
     "Slides": "",
     "Quiz": "",
@@ -144,7 +144,7 @@
   },
   {
     "Date": "Dec 14",
-    "Topic": "Final Project Presentations II (Exam period)",
+    "Topic": "Final Project Presentations II /n(Exam period)",
     "Reading": "-",
     "Slides": "",
     "Quiz": "",
