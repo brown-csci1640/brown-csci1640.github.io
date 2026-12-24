@@ -90,8 +90,8 @@
     "Slides": "https://drive.google.com/file/d/1FpkCfdXsdOdoBpbWBBhaBBM8N35wlPdV/view?usp=sharing",
     "Quiz": "",
     "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=917eff1d-bad9-418a-89d3-b50b01630731",
-    "Homework": "https://www.gradescope.com/courses/1399303",
-    "HomeworkLabel": "HW 1-2 zip submission (due Nov 10)"
+    "Homework": "https://drive.google.com/file/d/1oyNtscPhifTq56uS_QXjhM4inKpA40qe/view?usp=drive_link",
+    "HomeworkLabel": "HW 3"
   },
   {
     "Date": "Nov 16",
@@ -102,7 +102,7 @@
     "Quiz": "",
     "Recording": "",
     "Homework": "https://drive.google.com/file/d/1oyNtscPhifTq56uS_QXjhM4inKpA40qe/view?usp=drive_link",
-    "HomeworkLabel": "HW 3 PDF (due Dec 1)"
+    "HomeworkLabel": "HW 3"
   },
   {
     "Date": "Nov 23",
@@ -111,7 +111,8 @@
     "Slides": "https://drive.google.com/file/d/1lghufwvyhmL_YfVZinYDz1NkYce0VfQk/view?usp=sharing",
     "Quiz": "",
     "Recording": "",
-    "Homework": ""
+    "Homework": "https://drive.google.com/file/d/1xPO7A8-mzeXQmIQMKt68jbckNpHPDzCk/view?usp=drive_link",
+    "HomeworkLabel": "Final Project Milestone"
   },
   {
     "Date": "Nov 30",
@@ -150,6 +151,6 @@
     "Quiz": "",
     "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8008fa67-3c12-4bcb-bd6d-b521000bb23d",
     "Homework": "https://www.gradescope.com/courses/1399303",
-    "HomeworkLabel": "Final Project Submission (due Dec 15)"
+    "HomeworkLabel": "Final Project Submission"
   }
 ]
