@@ -66,8 +66,6 @@
     "Reading": "https://drive.google.com/drive/folders/17pyxEloSU_yKJQ-KOx6vSDTRPrZuT5fO?usp=sharing, https://brown-csci1640.github.io/#/resources",
     "ReadingLabel": "Class 6-7, General 4-6",
     "Slides": "https://drive.google.com/file/d/1oBaRYwNfiIFuvFqCW8q3eLBbCrN_vUCV/view?usp=sharing",
-    "Quiz": "https://www.gradescope.com/courses/1399303",
-    "QuizLabel": "Lectures 6 & 7 (Cancelled)",
     "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=eca9d45b-1f36-44cf-8a27-b4d4001f26ec",
     "Homework": "https://drive.google.com/file/d/16Y88GoZQeaIqeLAWC5seCCJoVHtGvZVH/view?usp=drive_link, https://docs.google.com/forms/d/e/1FAIpQLSeYVehGBB6fLxg4oblWEa6frSMC3DfbWVJSLWFp3DZSj_M6Wg/viewform",
     "HomeworkLabel": "HW 1-2, Final Project Proposal"
@@ -78,7 +76,8 @@
     "Reading": "https://drive.google.com/drive/folders/17pyxEloSU_yKJQ-KOx6vSDTRPrZuT5fO?usp=sharing",
     "ReadingLabel": "Class 8-9",
     "Slides": "https://drive.google.com/file/d/1GO5bwmchX3vQux4lDyYSOZK_ucKO2qs3/view?usp=sharing",
-    "Quiz": "",
+    "Quiz": "https://www.gradescope.com/courses/1399303",
+    "QuizLabel": "Lectures 6 & 7",
     "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b5108501-6848-4808-9375-b4d4001f2723",
     "Homework": ""
   },
@@ -129,7 +128,8 @@
     "Reading": "https://brown-csci1640.github.io/#/resources",
     "ReadingLabel": "Class 11",
     "Slides": "https://drive.google.com/file/d/1KPPqLLvqGvkFSMC4dDHlFq5oNMY1bnVW/view?usp=sharing",
-    "Quiz": "",
+    "Quiz": "https://www.gradescope.com/courses/1399303",
+    "QuizLabel": "Lectures 11 & 12",
     "Recording": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b18e332d-52a4-4267-902f-b4d4001f2a9d",
     "Homework": ""
   },
